@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Build output (installers / zips are published as GitHub Releases, not committed)
+build/
+dist/
+release/
+tools/tmp/
+*.spec
+
+# Built installer binaries
+/installer/*.exe
+
+# Runtime output
+logs/
+boot.txt
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
